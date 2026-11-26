@@ -1,0 +1,6 @@
+@lab12_kalinichenkoIKM_724a_HostAddress = http://localhost:5223
+
+GET {{lab12_kalinichenkoIKM_724a_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

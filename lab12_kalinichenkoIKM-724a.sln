@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab12_kalinichenkoIKM-724a", "lab12_kalinichenkoIKM-724a\lab12_kalinichenkoIKM-724a.csproj", "{BCAE203E-83AD-4D75-AC9C-96CF8C7E6805}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BCAE203E-83AD-4D75-AC9C-96CF8C7E6805}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCAE203E-83AD-4D75-AC9C-96CF8C7E6805}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCAE203E-83AD-4D75-AC9C-96CF8C7E6805}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCAE203E-83AD-4D75-AC9C-96CF8C7E6805}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {35CE9185-7BB2-4450-825D-0D2B288E13CE}
+	EndGlobalSection
+EndGlobal
